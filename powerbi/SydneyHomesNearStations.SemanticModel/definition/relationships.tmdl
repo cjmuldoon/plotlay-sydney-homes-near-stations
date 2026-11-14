@@ -1,0 +1,3 @@
+relationship 2050924c-5c39-eb8b-2ad1-98cd0af96f56
+	fromColumn: SA2Years.sa2_code
+	toColumn: SA2.sa2_code

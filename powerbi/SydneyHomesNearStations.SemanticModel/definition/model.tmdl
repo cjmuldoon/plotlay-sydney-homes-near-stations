@@ -1,0 +1,15 @@
+model Model
+	culture: en-AU
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-AU
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder","GetFile","Years","SA2Years","SA2"]
+
+ref table Years
+ref table SA2Years
+ref table SA2
+
+ref cultureInfo en-AU

@@ -1,0 +1,271 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "607673d35d3ff51ae153",
+  "position": {
+    "x": 1260,
+    "y": 138,
+    "z": 1,
+    "height": 872,
+    "width": 620,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SA2"
+                    }
+                  },
+                  "Property": "sa2_short"
+                }
+              },
+              "queryRef": "SA2.sa2_short",
+              "nativeQueryRef": "sa2_short",
+              "displayName": "sa2_short",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SA2Years"
+                    }
+                  },
+                  "Property": "Near, SA2"
+                }
+              },
+              "queryRef": "SA2Years.Near, SA2",
+              "nativeQueryRef": "Near, SA2",
+              "displayName": "Near a station"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "SA2Years"
+                  }
+                },
+                "Property": "Near, SA2"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The SA2s with most near a station'"
+                }
+              }
+            },
+            "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "36598db1350ffa194b93",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "SA2"
+              }
+            },
+            "Property": "sa2_short"
+          }
+        },
+        "type": "TopN",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "subquery",
+              "Expression": {
+                "Subquery": {
+                  "Query": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "s",
+                        "Entity": "SA2",
+                        "Type": 0
+                      },
+                      {
+                        "Name": "m",
+                        "Entity": "SA2Years",
+                        "Type": 0
+                      }
+                    ],
+                    "Select": [
+                      {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Source": "s"
+                            }
+                          },
+                          "Property": "sa2_short"
+                        },
+                        "Name": "field"
+                      }
+                    ],
+                    "OrderBy": [
+                      {
+                        "Direction": 2,
+                        "Expression": {
+                          "Measure": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "m"
+                              }
+                            },
+                            "Property": "Near, SA2"
+                          }
+                        }
+                      }
+                    ],
+                    "Top": 15
+                  }
+                }
+              },
+              "Type": 2
+            },
+            {
+              "Name": "s",
+              "Entity": "SA2",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "s"
+                          }
+                        },
+                        "Property": "sa2_short"
+                      }
+                    }
+                  ],
+                  "Table": {
+                    "SourceRef": {
+                      "Source": "subquery"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "name": "plotlay.categoryLabels",
+      "value": "[\"Avoca Beach\", \"Balgowlah - Clontarf\", \"Bateau Bay\", \"Baulkham Hills (West)\", \"Berowra - Brooklyn\", \"Bidwill - Hebersham\", \"Blackheath\", \"Blacktown (East)\", \"Blacktown (North)\", \"Blaxland - Warrimoo\", \"Bondi - Tamarama\", \"Bondi Beach\", \"Bonnyrigg Heights\", \"Bossley Park\", \"Box Head\", \"Budgewoi - Buff Point\", \"Cabramatta West\", \"Campbelltown\", \"Camperdown\", \"Canley Vale\", \"Canterbury (North)\", \"Castle Cove\", \"Chatswood (West)\", \"Chipping Norton\", \"Chittaway Bay\", \"Claymore - Eagle Vale\", \"Collaroy\", \"Concord - Mortlake\", \"Concord West\", \"Cronulla - Kurnell\", \"Dee Why (South)\", \"Double Bay\", \"Dural - Kenthurst\", \"Epping (East)\", \"Forestville\", \"Frenchs Forest\", \"Gladesville\", \"Gledswood Hills\", \"Glenmore Park\", \"Gorokan - Kanwal\", \"Greenfield Park\", \"Guildford\", \"Guildford West\", \"Holsworthy\", \"Horsley Park\", \"Hoxton Park - Carnes Hill\", \"Jamisontown\", \"Kellyville Ridge\", \"Kincumber\", \"Kingsgrove (South)\", \"Kogarah Bay - Carlton\", \"Kurrajong Heights\", \"Lake Munmorah\", \"Lawson - Hazelbrook\", \"Leppington\", \"Lilli Pilli - Port Hacking\", \"Macquarie Park\", \"Manly Vale\", \"Marsden Park\", \"Menai - Lucas Heights\", \"Mona Vale\", \"Monterey - Brighton-le\", \"Mulgoa - Luddenham\", \"Narrabeen\", \"Normanhurst\", \"North Narrabeen\", \"North Sydney\", \"Oyster Bay - Como\", \"Pagewood - Hillsdale\", \"Panania (North)\", \"Panania (South)\", \"Pemulwuy\", \"Pennant Hills\", \"Picton - Tahmoor\", \"Potts Point\", \"Rose Bay - Vaucluse\", \"Rosemeadow\", \"Rouse Hill\", \"Schofields (West)\", \"Smithfield\", \"South Hurstville\", \"Stanhope Gardens\", \"Summerland Point\", \"Sydenham - Tempe\", \"Sydney (North)\", \"Sydney (South)\", \"Terrey Hills\", \"Toongabbie\", \"Umina - Booker Bay\", \"Wahroonga (East)\", \"Wahroonga (West)\", \"Wamberal\", \"Wentworth Point\", \"Wentworthville\", \"West Hoxton\", \"West Ryde\", \"Yarramundi\"]"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+table Years
+	lineageTag: e4a00407-f4e1-4849-a66f-076123f38494
+
+	/// Dwellings approved, the years in view
+	measure 'Approved dwellings' = SUM ( Years[approved] )
+		formatString: #,0
+		lineageTag: 7829fb4d-727a-255f-ccd5-a30590887bb8
+
+	/// Approved dwellings estimated within a 10-minute walk of a station (shared by existing homes)
+	measure 'Near a station' = SUM ( Years[near] )
+		formatString: #,0
+		lineageTag: 684b5178-fb31-a449-0645-f5c9f6a11fdd
+
+	/// Share of approved dwellings near a station
+	measure 'Share near' = DIVIDE ( [Near a station], [Approved dwellings] )
+		formatString: 0.0%
+		lineageTag: 415619be-6ebc-9897-e025-f1abdeb591c8
+
+	/// The same, shared by homes added 2016 to 2021 (the year picked, or the average of the years in view)
+	measure 'Share near, by homes added' = AVERAGEX ( Years, Years[added_pct] ) / 100
+		formatString: 0.0%
+		lineageTag: 942a7252-7e1f-f018-5453-cf7e70d38aa5
+
+	column fy
+		dataType: int64
+		formatString: 0
+		lineageTag: e609eee8-ed93-3614-c38e-c75bea7cbb62
+		summarizeBy: none
+		sourceColumn: fy
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: string
+		lineageTag: e98df40a-db1f-a971-feee-c5350d6c58e6
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column approved
+		dataType: int64
+		formatString: #,0
+		lineageTag: 992d69dc-9e13-0f6a-e9aa-f527f208f8e4
+		summarizeBy: none
+		sourceColumn: approved
+
+		annotation SummarizationSetBy = Automatic
+
+	column near
+		dataType: int64
+		formatString: #,0
+		lineageTag: ede6e44c-2044-7135-165b-87ad1125c1ae
+		summarizeBy: none
+		sourceColumn: near
+
+		annotation SummarizationSetBy = Automatic
+
+	column share_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: ae4d433b-d1cc-b142-264b-a54dea68911c
+		summarizeBy: none
+		sourceColumn: share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column added_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: f28203cf-9b2a-ccaa-08c4-2c61096d0ba6
+		summarizeBy: none
+		sourceColumn: added_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column low_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 4f45357e-f1ea-e6d5-0dcb-c746a19a28f8
+		summarizeBy: none
+		sourceColumn: low_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column high_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: a6731435-7f31-b0a9-198e-3492303bc4a3
+		summarizeBy: none
+		sourceColumn: high_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column approved_in_split_sa2s_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1fe7bcf5-0d89-0595-03b7-d3ac95ef7a79
+		summarizeBy: none
+		sourceColumn: approved_in_split_sa2s_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Years = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(GetFile("tables/fy.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"fy", "year", "approved", "near", "share_pct", "added_pct", "low_pct", "high_pct", "approved_in_split_sa2s_pct"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"fy", Int64.Type}, {"year", type text}, {"approved", Int64.Type}, {"near", Int64.Type}, {"share_pct", type number}, {"added_pct", type number}, {"low_pct", type number}, {"high_pct", type number}, {"approved_in_split_sa2s_pct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

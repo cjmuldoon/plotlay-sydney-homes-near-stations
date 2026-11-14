@@ -1,0 +1,42 @@
+table SA2
+	lineageTag: 098bc0ff-5209-6e26-0be0-66740679b40c
+
+	column sa2_code
+		dataType: string
+		lineageTag: 14e4c328-9429-7f0c-5768-964dbf74b9a6
+		summarizeBy: none
+		sourceColumn: sa2_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column sa2_name
+		dataType: string
+		lineageTag: 28dd43a2-c4be-a2d9-a1ef-d41b5a7a93ec
+		summarizeBy: none
+		sourceColumn: sa2_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column sa2_short
+		dataType: string
+		lineageTag: 007b23de-e287-bbe0-928d-cd1d4ac6e83e
+		summarizeBy: none
+		sourceColumn: sa2_short
+
+		annotation SummarizationSetBy = Automatic
+
+	partition SA2 = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(GetFile("tables/sa2_fy.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"sa2_code", "sa2_name"}),
+				    Typed = Table.TransformColumnTypes(Kept, {{"sa2_code", type text}, {"sa2_name", type text}}, "en-US"),
+				    Distinct = Table.Distinct(Typed, {"sa2_code"}),
+				    ShortNames_sa2_short = [#"Avoca Beach - Copacabana" = "Avoca Beach", #"Balgowlah - Clontarf - Seaforth" = "Balgowlah - Clontarf", #"Bateau Bay - Killarney Vale" = "Bateau Bay", #"Baulkham Hills (West) - Bella Vista" = "Baulkham Hills (West)", #"Berowra - Brooklyn - Cowan" = "Berowra - Brooklyn", #"Bidwill - Hebersham - Emerton" = "Bidwill - Hebersham", #"Blackheath - Megalong Valley" = "Blackheath", #"Blacktown (East) - Kings Park" = "Blacktown (East)", #"Blacktown (North) - Marayong" = "Blacktown (North)", #"Blaxland - Warrimoo - Lapstone" = "Blaxland - Warrimoo", #"Bondi - Tamarama - Bronte" = "Bondi - Tamarama", #"Bondi Beach - North Bondi" = "Bondi Beach", #"Bonnyrigg Heights - Bonnyrigg" = "Bonnyrigg Heights", #"Bossley Park - Abbotsbury" = "Bossley Park", #"Box Head - MacMasters Beach" = "Box Head", #"Budgewoi - Buff Point - Halekulani" = "Budgewoi - Buff Point", #"Cabramatta West - Mount Pritchard" = "Cabramatta West", #"Campbelltown - Woodbine" = "Campbelltown", #"Camperdown - Darlington" = "Camperdown", #"Canley Vale - Canley Heights" = "Canley Vale", #"Canterbury (North) - Ashbury" = "Canterbury (North)", #"Castle Cove - Northbridge" = "Castle Cove", #"Chatswood (West) - Lane Cove North" = "Chatswood (West)", #"Chipping Norton - Moorebank" = "Chipping Norton", #"Chittaway Bay - Tumbi Umbi" = "Chittaway Bay", #"Claymore - Eagle Vale - Raby" = "Claymore - Eagle Vale", #"Collaroy - Collaroy Plateau" = "Collaroy", #"Concord - Mortlake - Cabarita" = "Concord - Mortlake", #"Concord West - North Strathfield" = "Concord West", #"Cronulla - Kurnell - Bundeena" = "Cronulla - Kurnell", #"Dee Why (South) - North Curl Curl" = "Dee Why (South)", #"Double Bay - Darling Point" = "Double Bay", #"Dural - Kenthurst - Wisemans Ferry" = "Dural - Kenthurst", #"Epping (East) - North Epping" = "Epping (East)", #"Forestville - Killarney Heights" = "Forestville", #"Frenchs Forest - Oxford Falls" = "Frenchs Forest", #"Gladesville - Huntleys Point" = "Gladesville", #"Gledswood Hills - Gregory Hills" = "Gledswood Hills", #"Glenmore Park - Regentville" = "Glenmore Park", #"Gorokan - Kanwal - Charmhaven" = "Gorokan - Kanwal", #"Greenfield Park - Prairiewood" = "Greenfield Park", #"Guildford - South Granville" = "Guildford", #"Guildford West - Merrylands West" = "Guildford West", #"Holsworthy - Wattle Grove" = "Holsworthy", #"Horsley Park - Kemps Creek" = "Horsley Park", #"Hoxton Park - Carnes Hill - Horningsea Park" = "Hoxton Park - Carnes Hill", #"Jamisontown - South Penrith" = "Jamisontown", #"Kellyville Ridge - The Ponds" = "Kellyville Ridge", #"Kincumber - Picketts Valley" = "Kincumber", #"Kingsgrove (South) - Bardwell Park" = "Kingsgrove (South)", #"Kogarah Bay - Carlton - Allawah" = "Kogarah Bay - Carlton", #"Kurrajong Heights - Ebenezer" = "Kurrajong Heights", #"Lake Munmorah - Mannering Park" = "Lake Munmorah", #"Lawson - Hazelbrook - Linden" = "Lawson - Hazelbrook", #"Leppington - Catherine Field" = "Leppington", #"Lilli Pilli - Port Hacking - Dolans Bay" = "Lilli Pilli - Port Hacking", #"Macquarie Park - Marsfield" = "Macquarie Park", #"Manly Vale - Allambie Heights" = "Manly Vale", #"Marsden Park - Shanes Park" = "Marsden Park", #"Menai - Lucas Heights - Woronora" = "Menai - Lucas Heights", #"Mona Vale - Warriewood (North)" = "Mona Vale", #"Monterey - Brighton-le-Sands - Kyeemagh" = "Monterey - Brighton-le", #"Mulgoa - Luddenham - Orchard Hills" = "Mulgoa - Luddenham", #"Narrabeen - Wheeler Heights" = "Narrabeen", #"Normanhurst - Thornleigh - Westleigh" = "Normanhurst", #"North Narrabeen - Warriewood (South)" = "North Narrabeen", #"North Sydney - Lavender Bay" = "North Sydney", #"Oyster Bay - Como - Jannali" = "Oyster Bay - Como", #"Pagewood - Hillsdale - Daceyville" = "Pagewood - Hillsdale", #"Panania (North) - Milperra" = "Panania (North)", #"Panania (South) - Picnic Point" = "Panania (South)", #"Pemulwuy - Greystanes (North)" = "Pemulwuy", #"Pennant Hills - Cheltenham" = "Pennant Hills", #"Picton - Tahmoor - Buxton" = "Picton - Tahmoor", #"Potts Point - Woolloomooloo" = "Potts Point", #"Rose Bay - Vaucluse - Watsons Bay" = "Rose Bay - Vaucluse", #"Rosemeadow - Glen Alpine" = "Rosemeadow", #"Rouse Hill - Beaumont Hills" = "Rouse Hill", #"Schofields (West) - Colebee" = "Schofields (West)", #"Smithfield - Wetherill Park" = "Smithfield", #"South Hurstville - Blakehurst" = "South Hurstville", #"Stanhope Gardens - Parklea" = "Stanhope Gardens", #"Summerland Point - Gwandalan" = "Summerland Point", #"Sydenham - Tempe - St Peters" = "Sydenham - Tempe", #"Sydney (North) - Millers Point" = "Sydney (North)", #"Sydney (South) - Haymarket" = "Sydney (South)", #"Terrey Hills - Duffys Forest" = "Terrey Hills", #"Toongabbie - Constitution Hill" = "Toongabbie", #"Umina - Booker Bay - Patonga" = "Umina - Booker Bay", #"Wahroonga (East) - Warrawee" = "Wahroonga (East)", #"Wahroonga (West) - Waitara" = "Wahroonga (West)", #"Wamberal - Forresters Beach" = "Wamberal", #"Wentworth Point - Sydney Olympic Park" = "Wentworth Point", #"Wentworthville - Westmead" = "Wentworthville", #"West Hoxton - Middleton Grange" = "West Hoxton", #"West Ryde - Meadowbank" = "West Ryde", #"Yarramundi - Londonderry" = "Yarramundi"],
+				    Short_sa2_short = Table.AddColumn(Distinct, "sa2_short", each Record.FieldOrDefault(ShortNames_sa2_short, [sa2_name], [sa2_name]), type text)
+				in
+				    Short_sa2_short
+
+	annotation PBI_ResultType = Table

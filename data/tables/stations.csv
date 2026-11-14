@@ -1,0 +1,280 @@
+tsn,station,mode,modes,counts_from_fy,lat,lng
+222020,Allawah Station,Train,"Train, Bus",2017,-33.96958391,151.11433
+220322,Arlington Light Rail,Light rail,Light rail,2017,-33.90184127,151.1380613
+220520,Arncliffe Station,Train,"Train, Bus, Taxi",2017,-33.93645619,151.1472995
+206410,Artarmon Station,Train,"Train, Taxi",2017,-33.80890264,151.1852939
+213110,Ashfield Station,Train,"Train, Bus, Taxi",2017,-33.88755061,151.1255042
+207730,Asquith Station,Train,Train,2017,-33.68876996,151.1080252
+214410,Auburn Station,Train,"Train, Bus, Taxi",2017,-33.8492696,151.032867
+200952,Bank Street Light Rail,Light rail,Light rail,2020,-33.87091734,151.192293
+221610,Banksia Station,Train,"Train, Bus, Taxi",2017,-33.94528645,151.1404316
+220010,Bankstown Station,Train,"Metro, Train, Bus, Taxi",2017,-33.91786454,151.0346869
+200046,Barangaroo Station,Metro,"Metro, Bus, Ferry, Taxi",2025,-33.859163,151.202555
+220710,Bardwell Park Station,Train,"Train, Bus",2017,-33.93161666,151.1248574
+257420,Bargo Station,Train,"Train, Bus",2017,-34.29136493,150.5802091
+211910,Beecroft Station,Train,"Train, Bus, Taxi",2017,-33.74995417,151.0662982
+278620,Bell Station,Train,Train,2017,-33.50568554,150.2788861
+2153478,Bella Vista Station,Metro,"Metro, Bus, Taxi",2020,-33.730592,150.944024
+219210,Belmore Station,Metro,"Metro, Bus, Taxi",2017,-33.91721798,151.0887332
+2151155,Benaud Oval Light Rail,Light rail,Light rail,2025,-33.800814,151.004558
+214120,Berala Station,Train,"Train, Bus, Taxi",2017,-33.87183567,151.0324418
+208110,Berowra Station,Train,"Train, Bus",2017,-33.6236572,151.1529711
+220910,Beverly Hills Station,Train,"Train, Bus, Taxi",2017,-33.94884857,151.0816922
+220720,Bexley North Station,Train,"Train, Bus",2017,-33.93756601,151.1133973
+214320,Birrong Station,Train,Train,2017,-33.8932786,151.0240413
+278510,Blackheath Station,Train,"Train, Bus, Taxi",2017,-33.63288104,150.284345
+214810,Blacktown Station,Train,"Train, Bus, Taxi",2017,-33.76822903,150.9075105
+277410,Blaxland Station,Train,"Train, Bus, Taxi",2017,-33.74357659,150.6095957
+202210,Bondi Junction Station,Train,"Train, Bus, Taxi",2017,-33.89120228,151.2483843
+2000177,Bridge Street Light Rail,Light rail,"Light rail, Taxi",2020,-33.864128,151.207465
+278410,Bullaburra Station,Train,"Train, Bus",2017,-33.72360616,150.4146074
+213410,Burwood Station,Train,"Train, Bus, Taxi",2017,-33.87731465,151.1047622
+216620,Cabramatta Station,Train,"Train, Bus, Taxi",2017,-33.89486655,150.9388206
+256020,Campbelltown Station,Train,"Train, Bus, Taxi",2017,-34.06383549,150.813929
+219410,Campsie Station,Metro,"Metro, Bus, Taxi",2017,-33.91048116,151.1026308
+216610,Canley Vale Station,Train,"Train, Bus",2017,-33.88679793,150.943987
+219320,Canterbury Station,Metro,"Metro, Bus",2017,-33.91167214,151.1182133
+2000200,Capitol Square Light Rail,Light rail,Light rail,2017,-33.87975438,151.2056556
+222910,Caringbah Station,Train,"Train, Bus, Taxi",2017,-34.04161039,151.1227476
+2118249,Carlingford Light Rail,Light rail,"Light rail, Taxi",2025,-33.781969,151.047184
+221810,Carlton Station,Train,"Train, Bus, Taxi",2017,-33.96826632,151.1243369
+216330,Carramar Station,Train,Train,2017,-33.88431779,150.9615486
+2154391,Castle Hill Station,Metro,"Metro, Bus, Taxi",2020,-33.731485,151.007809
+217030,Casula Station,Train,Train,2017,-33.94981838,150.911946
+200060,Central Station,Train,"Metro, Train, Bus, Light rail, Taxi",2017,-33.88388163,151.2058293
+206710,Chatswood Station,Train,"Metro, Train, Bus, Taxi",2017,-33.79713406,151.1808207
+211920,Cheltenham Station,Train,Train,2017,-33.75586837,151.0788513
+2126158,Cherrybrook Station,Metro,"Metro, Bus, Taxi",2020,-33.736703,151.031977
+216220,Chester Hill Station,Train,"Train, Bus, Taxi",2017,-33.8835435,150.9994456
+2145553,Children's Hospital Light Rail,Light rail,Light rail,2025,-33.802589,150.993036
+2000169,Chinatown Light Rail,Light rail,"Light rail, Taxi",2020,-33.878579,151.205567
+2150135,Church Street Light Rail,Light rail,Light rail,2025,-33.812947,151.003617
+200020,Circular Quay Station,Train,"Train, Bus, Ferry, Light rail, Taxi",2017,-33.86132358,151.2103898
+275630,Clarendon Station,Train,Train,2017,-33.60895245,150.7885628
+214230,Clyde Station,Train,Train,2017,-33.83628176,151.0174895
+222610,Como Station,Train,Train,2017,-34.00426616,151.0679988
+213810,Concord West Station,Train,Train,2017,-33.84873998,151.0856262
+2000204,Convention Light Rail,Light rail,Light rail,2017,-33.87262846,151.198123
+208120,Cowan Station,Train,Train,2017,-33.59310763,151.1717177
+223020,Cronulla Station,Train,"Train, Bus, Ferry, Taxi",2017,-34.05625171,151.1515424
+206516,Crows Nest Station,Metro,"Metro, Bus, Taxi",2025,-33.825649,151.19919
+213210,Croydon Station,Train,Train,2017,-33.88323425,151.1154882
+211410,Denistone Station,Train,Train,2017,-33.79990618,151.0875503
+202020,Domestic Airport Station,Train,"Train, Bus, Taxi",2017,-33.93365963,151.1807857
+276710,Doonside Station,Train,"Train, Bus, Taxi",2017,-33.76398502,150.8683521
+256910,Douglas Park Station,Train,Train,2017,-34.18322665,150.7099378
+220355,Dulwich Grove Light Rail,Light rail,Light rail,2017,-33.9050373,151.1390126
+220359,Dulwich Hill Light Rail,Train,"Train, Light rail",2017,-33.91030497,151.1400854
+220310,Dulwich Hill Station,Metro,"Metro, Bus, Light rail",2017,-33.91110223,151.1409894
+211753,Dundas Light Rail,Light rail,Light rail,2025,-33.803808,151.033222
+203362,ES Marks Light Rail,Light rail,Light rail,2020,-33.905813,151.223925
+221320,East Hills Station,Train,"Train, Bus",2017,-33.96160677,150.9848973
+275310,East Richmond Station,Train,"Train, Bus",2017,-33.60179614,150.759234
+212210,Eastwood Station,Train,"Train, Bus, Taxi",2017,-33.7900214,151.0822335
+202710,Edgecliff Station,Train,"Train, Bus, Taxi",2017,-33.87925148,151.2361614
+217426,Edmondson Park Station,Train,"Train, Bus, Taxi",2017,-33.9693,150.8587
+275020,Emu Plains Station,Train,"Train, Bus",2017,-33.74556778,150.6722867
+223310,Engadine Station,Train,"Train, Bus, Taxi",2017,-34.06789901,151.0146529
+212110,Epping Station,Train,"Metro, Train, Bus, Taxi",2017,-33.77284145,151.0821766
+204310,Erskineville Station,Train,"Train, Bus",2017,-33.9008581,151.1853076
+2000203,Exhibition Centre Light Rail,Light rail,Light rail,2017,-33.87719386,151.1997027
+216510,Fairfield Station,Train,"Train, Bus, Taxi",2017,-33.87233065,150.9570711
+277610,Faulconbridge Station,Train,"Train, Bus",2017,-33.69648835,150.5350339
+2150163,Fennell Street Light Rail,Light rail,Light rail,2025,-33.805187,151.005833
+214020,Flemington Station,Train,"Train, Bus, Taxi",2017,-33.86482229,151.0697665
+200066,Gadigal Station,Metro,"Metro, Bus, Taxi",2025,-33.873882,151.208552
+203755,Glebe Light Rail,Light rail,Light rail,2017,-33.87715587,151.1873612
+277310,Glenbrook Station,Train,"Train, Bus",2017,-33.76900437,150.6208342
+216710,Glenfield Station,Train,"Train, Bus, Taxi",2017,-33.97236827,150.8928072
+207210,Gordon Station,Train,"Train, Bus, Taxi",2017,-33.75600864,151.154528
+225040,Gosford Station,Train,"Train, Bus, Taxi",2017,-33.42388261,151.3417109
+214240,Granville Station,Train,"Train, Bus, Taxi",2017,-33.83317598,151.0124947
+201710,Green Square Station,Train,"Train, Bus",2017,-33.90606259,151.2024745
+216110,Guildford Station,Train,"Train, Bus, Taxi",2017,-33.8545057,150.984361
+222710,Gymea Station,Train,"Train, Bus, Taxi",2017,-34.03489294,151.0854766
+215010,Harris Park Station,Train,Train,2017,-33.82326002,151.0076387
+208310,Hawkesbury River Station,Train,"Train, Bus, Ferry",2017,-33.54678835,151.2265104
+204091,Hawthorne Light Rail,Light rail,Light rail,2017,-33.87972548,151.1471308
+2000168,Haymarket Light Rail,Light rail,"Bus, Light rail, Taxi",2020,-33.881447,151.205334
+277910,Hazelbrook Station,Train,"Train, Bus, Taxi",2017,-33.72397351,150.4546038
+223320,Heathcote Station,Train,"Train, Taxi",2017,-34.08823661,151.0080024
+2154392,Hills Showground Station,Metro,"Metro, Bus, Taxi",2020,-33.72782,150.987345
+217310,Holsworthy Station,Train,"Train, Bus, Taxi",2017,-33.96320957,150.9568946
+214010,Homebush Station,Train,"Train, Bus, Taxi",2017,-33.86673988,151.0864413
+207720,Hornsby Station,Train,"Train, Bus, Taxi",2017,-33.70280124,151.098494
+219310,Hurlstone Park Station,Metro,"Metro, Bus",2017,-33.91042225,151.1320925
+222010,Hurstville Station,Train,"Train, Bus, Taxi",2017,-33.96745356,151.1027571
+256510,Ingleburn Station,Train,"Train, Bus, Taxi",2017,-33.9970797,150.8649205
+202030,International Airport Station,Train,"Train, Bus, Taxi",2017,-33.93498823,151.1658913
+222620,Jannali Station,Train,"Train, Bus, Taxi",2017,-34.01612866,151.0646645
+200948,John Street Square Light Rail,Light rail,Light rail,2017,-33.86722922,151.1918901
+203756,Jubilee Park Light Rail,Light rail,Light rail,2017,-33.87537487,151.1787626
+203294,Juniors Kingsford Light Rail,Light rail,Light rail,2020,-33.925055,151.229181
+278020,Katoomba Station,Train,"Train, Taxi",2017,-33.71157344,150.3111602
+2155382,Kellyville Station,Metro,"Metro, Bus, Taxi",2020,-33.713514,150.935304
+203361,Kensington Light Rail,Light rail,Light rail,2020,-33.909358,151.223357
+207110,Killara Station,Train,"Train, Bus",2017,-33.76540899,151.1616474
+201110,Kings Cross Station,Train,"Train, Bus, Taxi",2017,-33.87454091,151.2223342
+203295,Kingsford Light Rail,Light rail,Light rail,2020,-33.921856,151.226878
+220810,Kingsgrove Station,Train,"Train, Bus, Taxi",2017,-33.94063602,151.1004839
+274720,Kingswood Station,Train,"Train, Bus, Taxi",2017,-33.7582512,150.7198236
+223230,Kirrawee Station,Train,"Train, Taxi",2017,-34.03501535,151.0713153
+221710,Kogarah Station,Train,"Train, Bus, Taxi",2017,-33.96214931,151.1326415
+225620,Koolewong Station,Train,"Train, Bus",2017,-33.46697442,151.318655
+219510,Lakemba Station,Metro,"Metro, Bus, Taxi",2017,-33.92012699,151.0759555
+275030,Lapstone Station,Train,Train,2017,-33.77369788,150.6427966
+278310,Lawson Station,Train,"Train, Bus, Taxi",2017,-33.71914485,150.4298244
+204090,Leichhardt North Light Rail,Light rail,Light rail,2017,-33.87498209,151.1538683
+216310,Leightonfield Station,Train,"Train, Bus",2017,-33.8815017,150.9849671
+217933,Leppington Station,Train,"Train, Bus, Taxi",2017,-33.9544,150.8081
+256010,Leumeah Station,Train,"Train, Bus, Taxi",2017,-34.0511705,150.8300507
+278010,Leura Station,Train,"Train, Bus, Taxi",2017,-33.71172185,150.3302704
+204920,Lewisham Station,Train,"Train, Bus",2017,-33.89327853,151.1472725
+204950,Lewisham West Light Rail,Light rail,Light rail,2017,-33.89398857,151.1432381
+214110,Lidcombe Station,Train,"Train, Bus, Taxi",2017,-33.86388935,151.0453895
+204089,Lilyfield Light Rail,Light rail,Light rail,2017,-33.87408114,151.1651053
+277820,Linden Station,Train,"Train, Bus",2017,-33.71500231,150.5052641
+207010,Lindfield Station,Train,"Train, Bus, Taxi",2017,-33.77518546,151.1691106
+225070,Lisarow Station,Train,"Train, Bus",2017,-33.38231099,151.3698171
+217020,Liverpool Station,Train,"Train, Bus, Taxi",2017,-33.92510969,150.9270542
+223220,Loftus Station,Train,"Train, Bus",2017,-34.04513834,151.05132
+256030,Macarthur Station,Train,"Train, Bus, Taxi",2017,-34.07207332,150.7967371
+201520,Macdonaldtown Station,Train,Train,2017,-33.89666002,151.1862916
+256410,Macquarie Fields Station,Train,"Train, Bus",2017,-33.98480719,150.8788965
+211340,Macquarie Park Station,Metro,"Metro, Bus",2017,-33.78501276,151.1286414
+211310,Macquarie University Station,Metro,"Metro, Bus, Taxi",2017,-33.77741329,151.1181871
+214820,Marayong Station,Train,Train,2017,-33.74645111,150.9001991
+204092,Marion Light Rail,Light rail,Light rail,2017,-33.88384696,151.1450903
+220410,Marrickville Station,Metro,"Metro, Bus, Taxi",2017,-33.91409037,151.1540328
+200030,Martin Place Station,Train,"Metro, Train, Bus",2017,-33.867728,151.210556
+202010,Mascot Station,Train,"Train, Taxi",2017,-33.92318797,151.1872531
+211430,Meadowbank Station,Train,"Train, Bus, Ferry, Taxi",2017,-33.81623815,151.0900609
+211497,Meadowbank Wharf,Train,"Train, Ferry",2017,-33.82114791,151.0898782
+278030,Medlow Bath Station,Train,Train,2017,-33.67387612,150.2807859
+256310,Menangle Park Station,Train,Train,2017,-34.1037012,150.7449558
+256810,Menangle Station,Train,Train,2017,-34.12520137,150.7444307
+216010,Merrylands Station,Train,"Train, Bus, Taxi",2017,-33.8363502,150.9928633
+206110,Milsons Point Station,Train,"Train, Bus, Ferry, Taxi",2017,-33.84589277,151.211825
+20611,Milsons Point Wharf,Train,"Train, Bus, Ferry, Taxi",2017,-33.84939899,151.2106384
+256610,Minto Station,Train,"Train, Bus, Taxi",2017,-34.02714972,150.8425967
+222810,Miranda Station,Train,"Train, Bus, Taxi",2017,-34.03635478,151.1028535
+202195,Moore Park Light Rail,Light rail,"Light rail, Taxi",2020,-33.89376,151.22178
+222310,Mortdale Station,Train,"Train, Bus, Taxi",2017,-33.97058667,151.0812881
+207910,Mount Colah Station,Train,"Train, Bus",2017,-33.67202205,151.1144926
+277010,Mount Druitt Station,Train,"Train, Bus, Taxi",2017,-33.76954233,150.8197988
+208010,Mount Kuring-gai Station,Train,"Train, Bus, Taxi",2017,-33.65300164,151.1368223
+278610,Mount Victoria Station,Train,"Train, Bus, Coach, Taxi",2017,-33.5881116,150.2569734
+275610,Mulgrave Station,Train,Train,2017,-33.62668367,150.830637
+200040,Museum Station,Train,"Train, Bus, Taxi",2017,-33.87569985,151.2101064
+2250772,Narara Station,Train,"Train, Bus",2017,-33.39478578,151.3443079
+220920,Narwee Station,Train,"Train, Bus, Taxi",2017,-33.94751814,151.0697482
+204210,Newtown Station,Train,"Train, Bus",2017,-33.89788301,151.1799247
+2151158,Ngara Light Rail,Light rail,Light rail,2025,-33.801459,151.001383
+225060,Niagara Park Station,Train,"Train, Bus",2017,-33.38333131,151.3542821
+207620,Normanhurst Station,Train,"Train, Bus, Taxi",2017,-33.72075274,151.0972405
+211320,North Ryde Station,Metro,"Metro, Bus",2017,-33.7944217,151.1379398
+213710,North Strathfield Station,Train,"Train, Bus",2017,-33.85868801,151.0879861
+206010,North Sydney Station,Train,"Train, Bus, Taxi",2017,-33.84120853,151.2074102
+2153477,Norwest Station,Metro,"Metro, Bus, Taxi",2020,-33.734348,150.963846
+222320,Oatley Station,Train,"Train, Bus, Taxi",2017,-33.98084516,151.0789651
+212710,Olympic Park Station,Train,"Train, Bus, Taxi",2017,-33.84652013,151.0695472
+225810,Ourimbah Station,Train,"Train, Bus",2017,-33.35960353,151.3699892
+2000202,Paddy's Markets Light Rail,Light rail,Light rail,2017,-33.87925321,151.2027409
+221110,Padstow Station,Train,"Train, Bus, Taxi",2017,-33.95189202,151.0325572
+221310,Panania Station,Train,"Train, Bus, Taxi",2017,-33.95431112,150.9978261
+2150132,Parramatta Square Light Rail,Light rail,Light rail,2025,-33.815554,151.005132
+215020,Parramatta Station,Train,"Train, Bus, Taxi",2017,-33.81757926,151.0055351
+214530,Pendle Hill Station,Train,"Train, Bus, Taxi",2017,-33.8013479,150.9563427
+212020,Pennant Hills Station,Train,"Train, Bus, Taxi",2017,-33.73793863,151.0725297
+275010,Penrith Station,Train,"Train, Bus, Taxi",2017,-33.75005529,150.6961348
+222210,Penshurst Station,Train,"Train, Bus, Taxi",2017,-33.96612954,151.0893865
+204910,Petersham Station,Train,"Train, Bus, Taxi",2017,-33.8938594,151.1551562
+257110,Picton Station,Train,"Train, Bus",2017,-34.17914657,150.6126016
+225030,Point Clare Station,Train,"Train, Bus",2017,-33.44577008,151.328556
+2150149,Prince Alfred Square Light Rail,Light rail,Light rail,2025,-33.809071,151.005257
+219610,Punchbowl Station,Metro,"Metro, Bus, Taxi",2017,-33.92537752,151.055867
+207310,Pymble Station,Train,"Train, Bus, Taxi",2017,-33.74472888,151.142138
+200946,Pyrmont Bay Light Rail,Light rail,Light rail,2017,-33.86920237,151.19755
+2000171,QVB Light Rail,Light rail,"Bus, Light rail, Taxi",2020,-33.871579,151.206961
+276310,Quakers Hill Station,Train,"Train, Bus, Taxi",2017,-33.72802483,150.886725
+200812,Railway Square Bus Interchange,Train,"Train, Bus, Light rail, Taxi",2017,-33.88362346,151.2034191
+2031167,Randwick Light Rail,Light rail,"Light rail, Taxi",2020,-33.917128,151.240527
+201510,Redfern Station,Train,"Train, Bus, Taxi",2017,-33.8923699,151.1984847
+214310,Regents Park Station,Train,"Train, Bus, Taxi",2017,-33.88298889,151.0241875
+221210,Revesby Station,Train,"Train, Bus, Taxi",2017,-33.95246003,151.0148384
+213820,Rhodes Station,Train,"Train, Bus",2017,-33.83053036,151.0870323
+275320,Richmond Station,Train,"Train, Bus, Taxi",2017,-33.59911164,150.753211
+276510,Riverstone Station,Train,"Train, Bus, Taxi",2017,-33.67904337,150.8602679
+221010,Riverwood Station,Train,"Train, Bus, Taxi",2017,-33.95153541,151.0520353
+2150128,Robin Thomas Light Rail,Light rail,Light rail,2025,-33.816922,151.011207
+221620,Rockdale Station,Train,"Train, Bus, Taxi",2017,-33.95188027,151.1368616
+276610,Rooty Hill Station,Train,"Train, Bus, Taxi",2017,-33.77151173,150.8450187
+214214,Rosehill Gardens Light Rail,Light rail,Light rail,2025,-33.818143,151.024491
+206910,Roseville Station,Train,"Train, Bus, Taxi",2017,-33.78422026,151.177266
+2155383,Rouse Hill Station,Metro,"Metro, Bus, Taxi",2020,-33.691986,150.924306
+202158,Royal Randwick Light Rail,Light rail,"Light rail, Taxi",2020,-33.905183,151.22883
+203817,Rozelle Bay Light Rail,Light rail,Light rail,2017,-33.87181104,151.1727016
+276220,Schofields Station,Train,"Train, Bus",2017,-33.70447724,150.8738169
+216210,Sefton Station,Train,Train,2017,-33.88523616,151.0112833
+214710,Seven Hills Station,Train,"Train, Bus, Taxi",2017,-33.77443043,150.9365134
+277720,Springwood Station,Train,"Train, Bus, Taxi",2017,-33.6988416,150.5639799
+200050,St James Station,Train,"Train, Bus",2017,-33.87069742,151.2118374
+206520,St Leonards Station,Train,"Train, Bus, Taxi",2017,-33.82238888,151.1941268
+276010,St Marys Station,Train,"Train, Bus, Taxi",2017,-33.76225585,150.776029
+204410,St Peters Station,Train,"Train, Bus",2017,-33.9073952,151.1802675
+204810,Stanmore Station,Train,"Train, Bus",2017,-33.89454885,151.1640093
+213510,Strathfield Station,Train,"Train, Bus, Taxi",2017,-33.8718105,151.0944271
+213010,Summer Hill Station,Train,"Train, Bus, Taxi",2017,-33.89056077,151.1394451
+201029,Surry Hills Light Rail,Light rail,"Light rail, Taxi",2020,-33.888102,151.211879
+223210,Sutherland Station,Train,"Train, Bus, Taxi",2017,-34.03178692,151.0571901
+204420,Sydenham Station,Train,"Metro, Train, Bus, Taxi",2017,-33.9143732,151.1666456
+257310,Tahmoor Station,Train,"Train, Taxi",2017,-34.22367667,150.5899106
+2155384,Tallawong Station,Metro,"Metro, Bus, Taxi",2020,-33.69163,150.906022
+225020,Tascott Station,Train,"Train, Bus",2017,-33.45135695,151.318056
+204093,Taverners Hill Light Rail,Light rail,Light rail,2017,-33.88930105,151.1452209
+211750,Telopea Light Rail,Light rail,"Bus, Light rail",2025,-33.794405,151.04113
+204430,Tempe Station,Train,Train,2017,-33.92450473,151.1565073
+200947,The Star Light Rail,Light rail,Light rail,2017,-33.8673489,151.1952012
+212010,Thornleigh Station,Train,"Train, Bus",2017,-33.7318712,151.078281
+214610,Toongabbie Station,Train,"Train, Bus, Taxi",2017,-33.787263,150.9514373
+200070,Town Hall Station,Train,"Train, Bus, Light rail, Taxi",2017,-33.87359633,151.2068993
+2150115,Tramway Avenue Light Rail,Light rail,Light rail,2025,-33.817206,151.018511
+225910,Tuggerah Station,Train,"Train, Bus, Taxi",2017,-33.30808648,151.4201526
+207410,Turramurra Station,Train,"Train, Bus, Taxi",2017,-33.73218221,151.1282818
+220530,Turrella Station,Train,"Train, Bus",2017,-33.92995296,151.139909
+203360,UNSW Anzac Parade Light Rail,Light rail,Light rail,2020,-33.916652,151.225903
+2031156,UNSW High Street Light Rail,Light rail,"Light rail, Taxi",2020,-33.91637,151.235534
+277710,Valley Heights Station,Train,"Train, Bus",2017,-33.70446573,150.583813
+206044,Victoria Cross Station,Metro,"Metro, Bus, Taxi",2025,-33.836431,151.207364
+216320,Villawood Station,Train,Train,2017,-33.88090168,150.9760479
+276520,Vineyard Station,Train,Train,2017,-33.65050415,150.8512458
+207610,Wahroonga Station,Train,"Train, Bus, Taxi",2017,-33.7174292,151.1168923
+207710,Waitara Station,Train,"Train, Bus",2017,-33.70999326,151.1043411
+2031157,Wansey Road Light Rail,Light rail,"Light rail, Taxi",2020,-33.910519,151.235208
+220320,Waratah Mills Light Rail,Light rail,Light rail,2017,-33.89877075,151.1401223
+225930,Warnervale Station,Train,"Train, Bus",2017,-33.24755931,151.4485623
+207420,Warrawee Station,Train,"Train, Bus",2017,-33.72428546,151.1217568
+277420,Warrimoo Station,Train,"Train, Bus",2017,-33.72119644,150.6019792
+217010,Warwick Farm Station,Train,"Train, Bus, Taxi",2017,-33.91344996,150.9350364
+223330,Waterfall Station,Train,"Train, Bus",2017,-34.13438522,150.9945115
+201721,Waterloo Station,Metro,"Metro, Bus, Taxi",2025,-33.897477,151.200173
+206020,Waverton Station,Train,"Train, Bus",2017,-33.83824525,151.1978555
+278210,Wentworth Falls Station,Train,"Train, Bus, Taxi",2017,-33.70947192,150.3763114
+200953,Wentworth Park Light Rail,Light rail,Light rail,2017,-33.87436029,151.1939664
+214520,Wentworthville Station,Train,"Train, Bus, Taxi",2017,-33.80719295,150.9726376
+274710,Werrington Station,Train,"Train, Bus",2017,-33.7592923,150.7583397
+211420,West Ryde Station,Train,"Train, Bus, Taxi",2017,-33.80717213,151.0902289
+2145584,Westmead Hospital Light Rail,Light rail,Light rail,2025,-33.804709,150.990075
+214510,Westmead Station,Train,"Train, Bus, Light rail, Taxi",2017,-33.80852937,150.9880115
+219520,Wiley Park Station,Metro,"Metro, Bus, Taxi",2017,-33.92300854,151.0672762
+275620,Windsor Station,Train,"Train, Bus, Taxi",2017,-33.61392767,150.811408
+220510,Wolli Creek Station,Train,"Train, Bus",2017,-33.92854683,151.1541132
+206510,Wollstonecraft Station,Train,"Train, Bus",2017,-33.83179487,151.191895
+277810,Woodford Station,Train,"Train, Bus",2017,-33.73544928,150.4819174
+223010,Woolooware Station,Train,"Train, Bus",2017,-34.04771809,151.1439953
+225610,Woy Woy Station,Train,"Train, Bus, Ferry, Taxi",2017,-33.48511249,151.3236239
+200080,Wynyard Station,Train,"Train, Bus, Light rail, Taxi",2017,-33.86589799,151.2057893
+225920,Wyong Station,Train,"Train, Bus, Taxi",2017,-33.28547923,151.4252562
+219910,Yagoona Station,Train,"Train, Bus, Taxi",2017,-33.90655337,151.0241519
+211656,Yallamundi Light Rail,Light rail,Light rail,2025,-33.809963,151.029271
+216120,Yennora Station,Train,Train,2017,-33.8647184,150.9710073
