@@ -7,7 +7,7 @@ Greater Sydney, July 2016 to June 2026: dwellings approved each financial year, 
 ## What it shows
 
 - **399,301 dwellings** were approved in Greater Sydney over the ten financial years.
-- An estimated **17.0% to 22.5%** of them were within a 10-minute walk of a station: about one in six to one in four, depending on how each SA2's approvals are shared out (below).
+- An estimated **17.0% to 22.5%** of them were within a 10-minute walk of a station, depending on how each SA2's approvals are shared out (below).
 - **20.1%** of the homes counted in the 2021 Census are within a 10-minute walk of a station open in 2025-26 (17.9% of a station open before 2016).
 - The share did not climb over the decade: 18.5% in the three years to June 2019 and 17.4% in the three to June 2026 (shared by existing homes). Approvals fell from 57,215 in 2016-17 to 27,327 in 2023-24.
 
